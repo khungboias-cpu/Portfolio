@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trần Quốc Tài - Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">TÀI TRẦN</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#hero">Đầu trang</a></li>
+                <li><a href="#about">Giới thiệu</a></li>
+                <li><a href="#skills">Kỹ năng</a></li>
+                <li><a href="#projects">Dự án</a></li>
+                <li><a href="#contact">Liên hệ</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>Xin chào, tôi là <span class="highlight">Trần Quốc Tài</span></h1>
+                <p class="subtitle">Sinh viên Công nghệ Thông tin tại Cao đẳng Văn Lang Sài Gòn</p>
+                <p class="brief">Định hướng trở thành Chuyên gia phân tích hệ thống và Kỹ sư phần mềm chuyên sâu với tư duy logic chặt chẽ.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn primary-btn">Xem Dự Án</a>
+                    <a href="#contact" class="btn secondary-btn">Liên Hệ</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="avatar.jpg" alt="Trần Quốc Tài" onerror="this.src='https://via.placeholder.com/300?text=Tai+Tran'">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">Mục Tiêu Nghề Nghiệp</h2>
+            <div class="about-grid">
+                <div class="about-box">
+                    <h3><i class="fa-solid fa-bullseye"></i> Ngắn hạn</h3>
+                    <p>Hoàn thiện chương trình học tại trường, tìm kiếm cơ hội thực tập tại các vị trí phát triển phần mềm, quản trị cơ sở dữ liệu hoặc tối ưu hóa quy trình vận hành hệ thống qua công nghệ.</p>
+                </div>
+                <div class="about-box">
+                    <h3><i class="fa-solid fa-graduation-cap"></i> Học vấn</h3>
+                    <p><strong>Trường Cao đẳng Văn Lang Sài Gòn</strong><br>Chuyên ngành: Công nghệ Thông tin<br>Thời gian: 2024 - 2026</p>
+                </div>
+                <div class="about-box-full">
+                    <h3><i class="fa-solid fa-rocket"></i> Dài hạn</h3>
+                    <p>Trở thành một Chuyên gia phân tích hệ thống hoặc Kỹ sư phần mềm chuyên sâu, kết hợp tư duy logic pháp lý chặt chẽ với các phương pháp lập trình hiện đại để xây dựng hệ thống quản trị doanh nghiệp tối ưu.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <h2 class="section-title">Kỹ Năng Chuyên Môn</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Ngôn ngữ & Tư duy</h3>
+                    <p>C++ (Cấu trúc dữ liệu & Giải thuật, Lập trình hướng đối tượng OOP).</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-database"></i></div>
+                    <h3>Cơ sở dữ liệu</h3>
+                    <p>MySQL (Thiết kế Schema, tối ưu hóa câu lệnh truy vấn Query, quản trị dữ liệu).</p>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Công nghệ & Phát triển</h3>
+                    <p>Vibe coding (Ứng dụng AI nâng cao hiệu suất, tối ưu hóa cấu trúc code, debug nhanh chóng), MS Visual Studio, Git/GitHub.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Dự Án Nổi Bật</h2>
+            <div class="project-card">
+                <div class="project-info">
+                    <h3>Hệ Thống Quản Lý Thư Viện (Library Management)</h3>
+                    <p class="tech-stack"><span>C++</span> <span>MySQL</span> <span>Connector/C++ (JDBC)</span> <span>MS Visual Studio</span></p>
+                    <p class="project-desc">Xây dựng ứng dụng quản lý Sách, Độc giả và Mượn/Trả theo thời gian thực.</p>
+                    <ul>
+                        <li><i class="fa-solid fa-check"></i> Thiết kế CSDL quan hệ (RDBMS) tối ưu khóa ngoại, đảm bảo toàn vẹn dữ liệu chặt chẽ.</li>
+                        <li><i class="fa-solid fa-check"></i> Áp dụng OOP tách biệt các module (Database, BookManager, ReaderManager, TransactionManager) giúp tăng tính đóng gói và dễ bảo trì.</li>
+                        <li><i class="fa-solid fa-check"></i> Sử dụng Connector/C++ để tối ưu truy vấn và kiểm tra logic tồn kho thực tế khi xử lý nghiệp vụ.</li>
+                    </ul>
+                    <a href="https://github.com/khungboias-cpu/LibraryManagement.git" target="_blank" class="btn repo-btn">
+                        <i class="fa-brands fa-github"></i> Xem mã nguồn trên GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Thông Tin Liên Hệ</h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <p><i class="fa-solid fa-envelope"></i> <strong>Email:</strong> khungboias@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i> <strong>Điện thoại:</strong> +84 334618191</p>
+                    <p><i class="fa-solid fa-location-dot"></i> <strong>Địa chỉ:</strong> 410/5, Xô Viết Nghệ Tĩnh, Khu phố 64, Phường Thạnh Mỹ Tây, Tp. Hồ Chí Minh</p>
+                    <p><i class="fa-brands fa-github"></i> <strong>GitHub:</strong> github.com/khungboias-cpu</p>
+                </div>
+                <form class="contact-form" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã gửi tin nhắn!');">
+                    <input type="text" placeholder="Họ và tên" required>
+                    <input type="email" placeholder="Email liên hệ" required>
+                    <textarea placeholder="Tin nhắn của bạn..." rows="5" required></textarea>
+                    <button type="submit" class="btn primary-btn">Gửi Lời Nhắn</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Trần Quốc Tài. Thiết kế cho bài tập cá nhân Front-end tĩnh.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
